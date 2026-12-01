@@ -135,6 +135,11 @@ nav.navbar .container .row,
   color: #0B93D5;
 }
 
+#block-barrio-child-slogancontent
+{
+  display: none;
+}
+
 /*----------------------------------------------------------------------------------------------------*/
 /*
   Contact Form
@@ -216,22 +221,6 @@ div.carousel.slide .carousel-control-next
 {
   font-size: 0;
   content: "";
-}
-
-
-/*----------------------------------------------------------------------------------------*/
-/*
-  jQuery UI
-*/
-
-.ui-dialog .ui-dialog-content
-{
-  padding: 15px;
-}
-
-.ui-widget.ui-widget-content
-{
-  border: none;
 }
 
 /*----------------------------------------------------------------------------------------------------*/

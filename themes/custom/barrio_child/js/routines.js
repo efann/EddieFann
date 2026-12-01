@@ -9,7 +9,7 @@ var Routines =
 
     SLOGAN_LINK: '#block-barrio-child-headerblock .slogan a',
     SLOGAN_DIALOG: '#Slogan',
-
+    SLOGAN_DIALOG_CONTENT: '#block-barrio-child-slogancontent .content',
     QUOTES_BLOCK: '#carousel_quotes_block',
 
     //----------------------------------------------------------------------------------------------------
@@ -40,11 +40,14 @@ var Routines =
     setupSloganDialog: function ()
     {
       // Should only exist on the front page.
-      var loText = jQuery(Routines.SLOGAN_DIALOG);
-      if (loText.length == 0)
+      let loDialog = jQuery(Routines.SLOGAN_DIALOG);
+      let loContent = jQuery(Routines.SLOGAN_DIALOG_CONTENT);
+      if ((loDialog.length === 0) || (loContent.length === 0))
       {
         return;
       }
+
+      loDialog.find('.modal-body').html(loContent);
 
       jQuery(Routines.SLOGAN_LINK).click(function (toEvent)
       {
@@ -61,7 +64,7 @@ var Routines =
     {
       var lcAJAX = '#ajax-loading';
       var loAJAX = jQuery(lcAJAX);
-      if (loAJAX.length == 0)
+      if (loAJAX.length === 0)
       {
         alert('The HTML element ' + lcAJAX + ' does not exist!');
         return;
