@@ -1,6 +1,6 @@
 /**
- * Updated November 30, 2026
- */
+ * Updated on December 1, 2026
+*/
 
 h1.title
 {
@@ -11,6 +11,7 @@ h1.title
 {
   min-height: 550px;
   padding-top: 75px;
+  transition: padding-top 0.3s ease;
 }
 
 /* Looks like 992 is the new mobile navicon */
