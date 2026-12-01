@@ -250,6 +250,12 @@ div.carousel.slide .carousel-control-next
   color: white;
 }
 
+.modal-body a
+{
+  display: initial !important;
+  padding: 0 !important;
+}
+
 .modal-header,
 .modal-body
 {
