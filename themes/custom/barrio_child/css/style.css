@@ -214,6 +214,11 @@ div.carousel.slide .carousel-control-next
   height: auto;
 }
 
+.carousel-indicators .active
+{
+  background-color: rgb(0, 113, 179);
+}
+
 /*
   The ::marker CSS pseudo-element is not used by default in Bootstrap's carousel because indicators are buttons rather than list items.
 */
